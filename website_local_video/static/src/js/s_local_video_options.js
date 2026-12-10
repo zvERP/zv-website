@@ -1,11 +1,6 @@
-/** @odoo-module **/
-
-import options from "web_editor.snippets.options";
-import ajax from "web.ajax";
-import core from "web.core";
-import Dialog from "web.Dialog";
-
-const _t = core._t;
+import { AlertDialog } from "@web/core/confirmation_dialog/confirmation_dialog";
+import { _t } from "@web/core/l10n/translation";
+import options from "@web_editor/js/editor/snippets.options";
 
 const BOOLEAN_OPTIONS = {
     toggleControls: "o_local_video_controls",
@@ -103,16 +98,33 @@ const LocalVideo = options.Class.extend({
     async _uploadFile(file) {
         this.$target.addClass("o_local_video_uploading");
         try {
-            const result = await ajax.post("/website_local_video/upload", { ufile: file });
-            if (!result || result.error) {
-                throw new Error(result && result.error || _t("The server did not return a valid response."));
+            const formData = new FormData();
+            formData.append("csrf_token", odoo.csrf_token);
+            formData.append("ufile", file);
+            const response = await fetch("/website_local_video/upload", {
+                method: "POST",
+                body: formData,
+            });
+            let result = null;
+            try {
+                result = await response.json();
+            } catch {
+                result = null;
+            }
+            if (!response.ok || !result || result.error) {
+                throw new Error(
+                    result && result.error
+                        || _t("The server did not return a valid response.")
+                );
             }
             this._setVideo(result);
         } catch (error) {
-            const message = error && error.responseJSON && error.responseJSON.error
-                || error && error.message
+            const message = error && error.message
                 || _t("The video could not be uploaded.");
-            Dialog.alert(this, message, { title: _t("Video upload failed") });
+            this.dialog.add(AlertDialog, {
+                title: _t("Video upload failed"),
+                body: message,
+            });
         } finally {
             this.$target.removeClass("o_local_video_uploading");
         }

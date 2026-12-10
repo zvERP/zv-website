@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="snippets" inherit_id="website.snippets" name="Local Video Snippet">
-        <xpath expr="//div[@id='snippet_structure']/div[hasclass('o_panel_body')]" position="inside">
+        <xpath expr="//snippets[@id='snippet_structure']" position="inside">
             <t t-snippet="website_local_video.s_local_video"
                string="Local Video"
+               group="content"
                t-thumbnail="/website_local_video/static/src/img/s_local_video.svg">
                 <keywords>video, local, upload, media</keywords>
             </t>
