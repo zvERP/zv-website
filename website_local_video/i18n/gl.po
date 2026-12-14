@@ -1,0 +1,201 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_local_video\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: Galician\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "16:9"
+msgstr ""
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "1:1"
+msgstr ""
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "4:3"
+msgstr ""
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "9:16"
+msgstr ""
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video
+msgid ""
+"<span class=\"fa fa-film fa-3x mb-3\"/>\n"
+"                        <strong>Upload a video from your computer</strong>\n"
+"                        <small>MP4, WebM, OGG, MOV or M4V</small>"
+msgstr ""
+"<span class=\"fa fa-film fa-3x mb-3\"/>\n"
+"                        <strong>Subir un vídeo desde o seu ordenador</strong>\n"
+"                        <small>MP4, WebM, OGG, MOV ou M4V</small>"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video
+msgid ""
+"<span class=\"fa fa-spinner fa-spin fa-2x mb-2\"/>\n"
+"                        <span>Uploading video…</span>"
+msgstr ""
+"<span class=\"fa fa-spinner fa-spin fa-2x mb-2\"/>\n"
+"                        <span>Subindo o vídeo…</span>"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Aspect ratio"
+msgstr "Proporción"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Autoplay (mutes video)"
+msgstr "Reprodución automática (silencia o vídeo)"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Contain"
+msgstr "Contén"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Contained"
+msgstr "Contido"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Cover"
+msgstr "Portada"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Fit"
+msgstr "Axuste"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Full width"
+msgstr "Largo completo"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.snippets
+msgid "Local Video"
+msgstr "Vídeo local"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Loop"
+msgstr "Bucle"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Muted"
+msgstr "Silenciado"
+
+#. module: website_local_video
+#. odoo-python
+#: code:addons/website_local_video/controllers/main.py:0
+#, python-format
+msgid "Odoo could not save the video."
+msgstr "Odoo non puido gardar o vídeo."
+
+#. module: website_local_video
+#. odoo-python
+#: code:addons/website_local_video/controllers/main.py:0
+#, python-format
+msgid "Select a video file to upload."
+msgstr "Seleccione un ficheiro de vídeo para subilo."
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Show controls"
+msgstr "Mostrar controis"
+
+#. module: website_local_video
+#. odoo-python
+#: code:addons/website_local_video/controllers/main.py:0
+#, python-format
+msgid "The selected video is empty."
+msgstr "O vídeo seleccionado está baleiro."
+
+#. module: website_local_video
+#. odoo-javascript
+#: code:addons/website_local_video/static/src/js/s_local_video_options.js:0
+#, python-format
+msgid "The server did not return a valid response."
+msgstr "O servidor non devolveu unha resposta válida."
+
+#. module: website_local_video
+#. odoo-javascript
+#: code:addons/website_local_video/static/src/js/s_local_video_options.js:0
+#, python-format
+msgid "The video could not be uploaded."
+msgstr "Non se puido subir o vídeo."
+
+#. module: website_local_video
+#. odoo-python
+#: code:addons/website_local_video/controllers/main.py:0
+#, python-format
+msgid "The video exceeds the allowed limit of %s MB."
+msgstr "O vídeo supera o límite permitido de %s MB."
+
+#. module: website_local_video
+#. odoo-python
+#: code:addons/website_local_video/controllers/main.py:0
+#, python-format
+msgid "Unsupported video format. Use MP4, WebM, OGG, MOV, or M4V."
+msgstr "Formato de vídeo non compatible. Use MP4, WebM, OGG, MOV ou M4V."
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Upload / replace"
+msgstr "Subir / substituír"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Video"
+msgstr "Vídeo"
+
+#. module: website_local_video
+#. odoo-javascript
+#: code:addons/website_local_video/static/src/js/s_local_video_options.js:0
+#, python-format
+msgid "Video upload failed"
+msgstr "Erro ao subir o vídeo"
+
+#. module: website_local_video
+#. odoo-python
+#: code:addons/website_local_video/controllers/main.py:0
+#, python-format
+msgid "Video uploaded from the Website Builder"
+msgstr "Vídeo subido desde o editor do sitio web"
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video_options
+msgid "Width"
+msgstr "Largura"
+
+#. module: website_local_video
+#. odoo-python
+#: code:addons/website_local_video/controllers/main.py:0
+#, python-format
+msgid "You do not have permission to edit this website."
+msgstr "Non ten permiso para editar este sitio web."
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.s_local_video
+msgid "Your browser cannot play this video."
+msgstr "O seu navegador non pode reproducir este vídeo."
+
+#. module: website_local_video
+#: model_terms:ir.ui.view,arch_db:website_local_video.snippets
+msgid "video, local, upload, media"
+msgstr "vídeo, local, subir, multimedia"

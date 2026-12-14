@@ -1,0 +1,42 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_local_video_background\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: Galician\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_local_video_background
+#. odoo-javascript
+#: code:addons/website_local_video_background/static/src/js/background_video_options.js:0
+#, python-format
+msgid "The server did not return a valid response."
+msgstr "O servidor non devolveu unha resposta válida."
+
+#. module: website_local_video_background
+#. odoo-javascript
+#: code:addons/website_local_video_background/static/src/js/background_video_options.js:0
+#, python-format
+msgid "The video could not be uploaded."
+msgstr "Non se puido subir o vídeo."
+
+#. module: website_local_video_background
+#: model_terms:ir.ui.view,arch_db:website_local_video_background.snippet_options_background_video
+msgid "Upload a video from your computer"
+msgstr "Subir un vídeo desde o seu equipo"
+
+#. module: website_local_video_background
+#: model_terms:ir.ui.view,arch_db:website_local_video_background.snippet_options_background_video
+msgid "Upload local"
+msgstr "Subir local"
+
+#. module: website_local_video_background
+#. odoo-javascript
+#: code:addons/website_local_video_background/static/src/js/background_video_options.js:0
+#, python-format
+msgid "Video upload failed"
+msgstr "Erro ao subir o vídeo"
